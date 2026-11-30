@@ -1,7 +1,7 @@
 # Capstone-Project
 CS5998 Capstone Project
 
-Project Status: Ongoing – Development and experimentation**
+Project Status: Ongoing – Development and experimentation
 
 ## Overview
 
